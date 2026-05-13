@@ -1,0 +1,10 @@
+.env
+.env.*
+node_modules/
+dist/
+.vite/
+build/
+coverage/
+client/node_modules/
+client/dist/
+server/node_modules/
